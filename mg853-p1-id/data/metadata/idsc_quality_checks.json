@@ -1,7 +1,7 @@
 {
   "pipeline_version": "1.1.0",
-  "gerado_em_utc": "2026-10-01T12:11:26Z",
-  "snapshot_date": "2026-10-01",
+  "gerado_em_utc": "2026-11-01T12:28:05Z",
+  "snapshot_date": "2026-11-01",
   "endpoint_municipal_selecionado": "buscarAllPerfilCidadeDetalhes",
   "deteccao_colunas": {
     "code_column_detected": "id",
