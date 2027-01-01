@@ -1,95 +1,95 @@
 {
   "pipeline_version": "1.1.0",
-  "gerado_em_utc": "2026-12-02T00:50:43Z",
-  "snapshot_date": "2026-12-02",
+  "gerado_em_utc": "2027-01-01T14:18:09Z",
+  "snapshot_date": "2027-01-01",
   "status_qualidade": "APROVADO",
   "chave_territorial_canonica": "cod_ibge_7",
   "fonte_principal": "IDSC-BR / Instituto Cidades Sustentáveis",
   "arquivos": [
     {
       "arquivo": "metadata/ibge_municipios_crosswalk.csv",
-      "sha256": "f60e44b0cbf5604c499284e0aa653da2a41a974c3ff50bd8d7b98fdafd574c99",
-      "bytes": 134381
+      "sha256": "01d3415f2cb0833d3df47e003364f4d25cf5e1b3f6271904f991fd2ea4a16f5a",
+      "bytes": 134384
     },
     {
       "arquivo": "metadata/idsc_quality_checks.json",
-      "sha256": "adefecf691b1bb8d50c7bed41fba77497b90ea3bc2752861dea328cd0bd363b8",
+      "sha256": "9ebf021ab4e7d0fd59ac89771708572942f585ec4430bede33534016de166e75",
       "bytes": 1268
     },
     {
       "arquivo": "metadata/idsc_source_inventory.csv",
-      "sha256": "418a8a034627263667d8dd8a4f2a89f4608f9615130043f840ced97995ccc907",
+      "sha256": "e72edfa55adb569d62885e8ef8d70ab23bf5c1421966d49c90d759e23bfe2529",
       "bytes": 1309
     },
     {
       "arquivo": "metadata/raw_manifest.json",
-      "sha256": "2372736bbfa5811a53d55ce9e2e51875e5685e48c5ab65023e6a7c35eb9b231b",
+      "sha256": "f956085a7e5ab60fec3550674541612c284c0fb35c458a2c7b258151384114e3",
       "bytes": 3140
     },
     {
       "arquivo": "mg853/mg_853_idsc_municipios.csv",
-      "sha256": "6609c93406d44976e9874269d6e2546036b0d6fb8b1a3f69801696b034e07438",
+      "sha256": "cd3c88c79a706c7f066bdc35ab7b444c17c3b348860109097a1aa72713a2681e",
       "bytes": 261374
     },
     {
       "arquivo": "mg853/mg_853_idsc_ods_long.csv",
-      "sha256": "fd1839f4c4b85bd888ccbaa4c7057c5639a7f86e725e7cd28ec53697e514fb99",
+      "sha256": "62d3e1e0419318ac23ab889779cae84071fed707b88e35c5981b82b47df1b94a",
       "bytes": 35174989
     },
     {
       "arquivo": "mg853/mg_853_idsc_ods_resumo_long.csv",
-      "sha256": "9654e3a8c07ecc2747e01775ddcfc8ff45092ca5d9bf7bb779e68b4e2b2e0e31",
+      "sha256": "9af8eb3f7f45e2802e71815e100e2d3e1adda9fe7eef70f33d9217472f4377b9",
       "bytes": 19337575
     },
     {
       "arquivo": "mg853/mg_853_idsc_series_long.csv",
-      "sha256": "38bb51ff34bcc601a3fe21626213a3030c6975367363c7040e328c00a5cd63ef",
-      "bytes": 9942376
+      "sha256": "e7a8d42fd2b0e61ca7bef9755dd3c7c1d61f0dea560fee1b2fa8feee43d5ed83",
+      "bytes": 9942371
     },
     {
       "arquivo": "normalized/idsc_brasil_buscarinfoindicadoridsc.csv",
-      "sha256": "0fdb6f03039cba02e16460b80ac54e3d2b4ac6362472ee18b28667aa9a1bbfab",
+      "sha256": "67fd1b958bb6a87a4f11665885e993e525b4f90a8ca097dc0236f0eebd31c7e1",
       "bytes": 53521
     },
     {
       "arquivo": "normalized/idsc_brasil_buscarlabelsods.csv",
-      "sha256": "439ea3642b960562df326fef956b8f519cc5764a5073efb54fa402079429ee3a",
+      "sha256": "ea3c7de12f1adead14a278ffc6d785c21fa7c06a4f4924e80caf0ad923206342",
       "bytes": 1394
     },
     {
       "arquivo": "normalized/idsc_brasil_buscarpanoramaodscidades.csv",
-      "sha256": "af1f28d046e7ae0c662f88e8ee5c744c70024efd185ad98032380ab20aaef12f",
-      "bytes": 10889623
+      "sha256": "d7b50dad9336df2c7e15604f4db66995fa4488dcc7d05abbf72838b92f665024",
+      "bytes": 10889622
     },
     {
       "arquivo": "normalized/idsc_brasil_municipios.csv",
-      "sha256": "47838f244e4d8f7ed25baa5f732d90164f01e1b09ec1c043dc6fe66b05987a71",
-      "bytes": 1686936
+      "sha256": "c224c7b116dc7ff66aded9a47c391e00c5367603c25de526a03f65fbd8bf67d3",
+      "bytes": 1686939
     },
     {
       "arquivo": "normalized/idsc_brasil_municipios_source_wide.csv.gz",
-      "sha256": "509cb7a44691e9d3f438a1c6837a205787a390292caea73259c3a40be65b38de",
-      "bytes": 1825274
+      "sha256": "0136f3b9fb86747007240418e3c04fe24ba84774d561efd1369539aad5031792",
+      "bytes": 1825954
     },
     {
       "arquivo": "normalized/idsc_brasil_ods_long.csv",
-      "sha256": "eee4bb424a4a7a3241b7fe3820ef23cb16ba455aad4f2d0661365592ea3daef7",
-      "bytes": 29872113
+      "sha256": "c430dae67656a18b24486ddd34ef3a724874d926b7bc8ec4e7a57ea58ae1276a",
+      "bytes": 29872164
     },
     {
       "arquivo": "raw/current/ibge_sidra_4714_municipios_2022.json.gz",
-      "sha256": "23f906c45dd7bc9fb0c903b367edbd48d6e03897e258dbb8d4ef8503741c0165",
-      "bytes": 88530
+      "sha256": "8d47551b64283d4f63736693e671123184af4c55cd855291cc3f694be136869c",
+      "bytes": 88528
     },
     {
       "arquivo": "raw/current/idsc_buscarAllPerfilCidade.json.gz",
-      "sha256": "fed70ccdf45da89eb908e3a24d4925ef1eac6340f04a80a0574598cb5b5e0bff",
-      "bytes": 124452
+      "sha256": "fb4e55c08dfe0d84da95dcca6792d800a40a9c3fcfec9e9847dd24c912712a7c",
+      "bytes": 124435
     },
     {
       "arquivo": "raw/current/idsc_buscarAllPerfilCidadeDetalhes.json.gz",
-      "sha256": "a73733d776a47f70f60df16eea7ce6f7b5bb97fe30c11fba6eeb21ba2e0da2d2",
-      "bytes": 1807223
+      "sha256": "9af95fa37df9774584c3a1d5143e542d922a3130b7c96e32c6cceedc94d8bdd6",
+      "bytes": 1807326
     },
     {
       "arquivo": "raw/current/idsc_buscarInfoIndicadorIdsc.json.gz",
@@ -103,8 +103,8 @@
     },
     {
       "arquivo": "raw/current/idsc_buscarPanoramaOdsCidades.json.gz",
-      "sha256": "c080bde83063c24ead74ba88b2d746fd664113453521e66aec8aa58e462c7baf",
-      "bytes": 1225625
+      "sha256": "b7bf59d61f69f718d5574399ec2af306c3af124edd0ce410001e02b017eff86c",
+      "bytes": 1225604
     }
   ],
   "persistencia_git": {
